@@ -5,7 +5,7 @@ contract MyToken {
  
     // Public variables to store token details 
     string public TokenName = "luffy"; 
-    string public TokenAbbrv = "zoro";
+    string public TokenAbbrv = "zoro"; 
     uint256 public totalSupply = 0: 
 
     // Mapping to store balances of addresses 
