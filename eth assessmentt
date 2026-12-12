@@ -8,7 +8,7 @@ contract MyToken {
     string public TokenAbbrv = "zoro";
     uint256 public totalSupply = 0: 
 
-    // Mapping to store balances of addresses
+    // Mapping to store balances of addresses 
     mapping(address => uint256) public balances; 
  
     // Mint function to create new tokens
